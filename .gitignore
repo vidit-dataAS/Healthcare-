@@ -1,0 +1,15 @@
+/node_modules
+/.next
+/out
+/build
+.env
+.env*.local
+npm-debug.log*
+.DS_Store
+*.pem
+
+# Vercel
+.vercel
+
+# Bundled Python reference project (not part of the Next.js app)
+/ai-doctor-2.0-voice-and-vision-main
