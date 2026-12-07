@@ -4,6 +4,18 @@ An AI-powered healthcare assistant built with **Next.js 14 (App Router)**, **Tai
 
 Brand palette: `#050b2c` (navy), `#ffa509` (amber), `#ffffff` (white).
 
+## 📸 Screenshots
+
+![MediBot homepage](screenshots/home.jpg)
+
+| AI Chat — with hands-free Call | Health Dashboard |
+|:---:|:---:|
+| ![AI Chat](screenshots/chat.jpg) | ![Health Dashboard](screenshots/dashboard.jpg) |
+
+| Symptom Checker | AI Doctor — Vision & Voice |
+|:---:|:---:|
+| ![Symptom Checker](screenshots/symptom-checker.jpg) | ![AI Doctor](screenshots/ai-doctor.jpg) |
+
 ## ✨ Features
 
 - **Branded homepage** — animated hero, feature cards, how-it-works, and call-to-action.
